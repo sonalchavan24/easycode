@@ -1,0 +1,85 @@
+# 1. Average marks
+Set maths to 78.
+Set science to 91.
+Set english to 65.
+Set total to maths plus science plus english.
+Set average to total divided by 3.
+Say "Your average is " and average.
+
+# 2. Grade from marks
+Ask "Enter your marks" and store it in marks.
+If marks is at least 90 then
+    Say "Grade A".
+Otherwise if marks is at least 75 then
+    Say "Grade B".
+Otherwise
+    Say "Keep practising".
+End if.
+
+# 3. Attendance percentage
+Set days present to 42.
+Set total days to 50.
+Set percentage to days present divided by total days times 100.
+If percentage is less than 75 then
+    Say "Attendance is low: " and percentage and "%".
+End if.
+
+# 4. Class results
+Set marks to the list 45, 82, 33, 91, 60.
+For each mark in marks
+    If mark is at least 40 then
+        Say mark and " - Pass".
+    Otherwise
+        Say mark and " - Fail".
+    End if.
+End for.
+
+# 5. Highest mark
+Set marks to the list 45, 82, 33, 91, 60.
+Set highest to the first item of marks.
+For each mark in marks
+    If mark is greater than highest then
+        Set highest to mark.
+    End if.
+End for.
+Say "Highest mark: " and highest.
+
+# 6. Times table
+Ask "Which table?" and store it in number.
+For each step from 1 to 10
+    Say number and " x " and step and " = " and number times step.
+End for.
+
+# 7. Quick quiz
+Set score to 0.
+Ask "What is the capital of India?" and store it in answer.
+If answer is "Delhi" then
+    Add 1 to score.
+End if.
+Say "Your score is " and score.
+
+# 8. Marks list with a function
+Define average of numbers
+    Set sum to 0.
+    For each n in numbers
+        Add n to sum.
+    End for.
+    Give back sum divided by the length of numbers.
+End define.
+Say "Class average: " and average of the list 70, 80, 90.
+
+# 9. Fees reminder
+Ask "Fees paid?" and store it in paid.
+If paid is "no" then
+    Say "Please pay before the 10th".
+Otherwise
+    Say "Thank you".
+End if.
+
+# 10. Countdown to exam
+Set days left to 5.
+Repeat 5 times
+    Say days left and " days left".
+    Subtract 1 from days left.
+End repeat.
+Say "Exam day!".
